@@ -1,73 +1,105 @@
-# Welcome to your Lovable project
+# 💊 Medicine Reminder App
 
-## Project info
+A lightweight and reliable **Medicine Reminder Application** that helps users manage their medications efficiently — even **without internet**.
 
-**URL**: https://lovable.dev/projects/a5f91175-382b-4bb2-b478-fc465e2f41d9
+This app is designed to work completely **offline**, storing all data locally on the device while providing smart reminders and easy scheduling.
 
-## How can I edit this code?
+---
 
-There are several ways of editing your application.
+## 🚀 Features
 
-**Use Lovable**
+* 📸 **Prescription Scanning (OCR)**
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/a5f91175-382b-4bb2-b478-fc465e2f41d9) and start prompting.
+  * Scan prescriptions using camera
+  * Extract medicine details automatically *(basic/local processing)*
 
-Changes made via Lovable will be committed automatically to this repo.
+* ⏰ **Smart Reminders**
 
-**Use your preferred IDE**
+  * Timely alerts for each dose
+  * Custom schedules (morning, afternoon, night, custom time)
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+* 📅 **Medication Scheduling**
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+  * Plan doses using a simple interface
+  * Track upcoming reminders easily
 
-Follow these steps:
+* 📦 **Medicine Tracking**
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
+  * Keep record of added medicines
+  * Simple local tracking system
+
+* 📡 **Fully Offline Support**
+
+  * No internet required
+  * Works completely on **local app data**
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React + TypeScript + Tailwind CSS
+* **UI Components:** shadcn-ui
+* **Build Tool:** Vite
+* **Storage:** Local Storage (Browser / Device Storage)
+
+---
+
+## 📂 Project Setup
+
+Run the project locally:
+
+```bash id="run01"
+# Clone the repository
 git clone <YOUR_GIT_URL>
 
-# Step 2: Navigate to the project directory.
+# Navigate to project directory
 cd <YOUR_PROJECT_NAME>
 
-# Step 3: Install the necessary dependencies.
-npm i
+# Install dependencies
+npm install
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Start development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 📱 How It Works
 
-**Use GitHub Codespaces**
+1. Add medicine manually or scan prescription
+2. Set reminder times
+3. App stores data locally
+4. Notifications remind you at scheduled times
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+---
 
-## What technologies are used for this project?
+## 🎯 Use Cases
 
-This project is built with:
+* Daily medicine tracking
+* Offline environments (no internet)
+* Simple and fast medication management
+* Students / personal health tracking
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+---
 
-## How can I deploy this project?
+## 🔮 Future Improvements
 
-Simply open [Lovable](https://lovable.dev/projects/a5f91175-382b-4bb2-b478-fc465e2f41d9) and click on Share -> Publish.
+* ☁️ Cloud sync (optional)
+* 🤖 Advanced OCR + AI parsing
+* 🔊 Voice reminders
+* 📊 Health insights dashboard
 
-## Can I connect a custom domain to my Lovable project?
+---
 
-Yes, you can!
+## 👨‍💻 Author
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+**Aman Sharma**
+Frontend Developer | Web Designer
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+---
+
+## ⭐ Support
+
+If you found this useful, consider giving it a ⭐ on GitHub!
+
+---
