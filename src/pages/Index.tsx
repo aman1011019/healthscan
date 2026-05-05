@@ -1,0 +1,20 @@
+// This page is no longer used - the app now uses a tabbed interface
+import { useEffect } from "react";
+
+const Index = () => {
+  useEffect(() => {
+    // Redirect to the main app
+    window.location.href = "/";
+  }, []);
+
+  return (
+    <div className="flex min-h-screen items-center justify-center bg-background">
+      <div className="text-center">
+        <h1 className="mb-4 text-4xl font-bold">Loading Medicine Reminder App...</h1>
+        <p className="text-xl text-muted-foreground">Taking you to your medicine dashboard</p>
+      </div>
+    </div>
+  );
+};
+
+export default Index;
